@@ -1,8 +1,0 @@
-// ---------- PIN ----------
-#define PIN_OLED_SDA    38
-#define PIN_OLED_SCL    39
-#define PIN_MQ          1
-#define PIN_DHT         2
-#define DHT_TYPE        DHT11
-#define PIN_SERVO_PAN   47   // kiri-kanan
-#define PIN_SERVO_TILT  48   // atas-bawah
