@@ -1,0 +1,17 @@
+# Dataset Raciq (format YOLO). Urutan nama kelas HARUS sama dengan saat labeling.
+# Kalau export dari Roboflow, pakai saja data.yaml dari Roboflow dan pastikan
+# kelas wajah bernama "wajah" (atau ubah FACE_CLASS di raciq_vision.py).
+path: dataset            # folder hasil split_dataset.py
+train: images/train
+val: images/val
+
+names:
+  0: wajah
+  1: kunyit
+  2: jahe
+  3: lengkuas
+  4: serai
+  5: bawang_merah
+  6: bawang_putih
+  7: cabai
+  8: tomat
